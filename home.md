@@ -38,19 +38,19 @@
 
 #### El proyecto no incluye características funcionales contributivas como:
 
-    * Galería multimedia
+* Galería multimedia
 
-    * Preguntas frecuentes
+* Preguntas frecuentes
 
-    * Redes sociales
+* Redes sociales
 
-    * Mapa de ubicación
+* Mapa de ubicación
 
-    * Migración de contenidos de los portales web del distrito.
+* Migración de contenidos de los portales web del distrito.
 
-    * Tratamiento de información a ser migrada, garantizando la calidad de la misma.
+* Tratamiento de información a ser migrada, garantizando la calidad de la misma.
 
-    * La administración y actualización de los portales web, una vez sea instalada la distribución distrital CMS.
+* La administración y actualización de los portales web, una vez sea instalada la distribución distrital CMS.
 
 ## Metodología de trabajo
 
