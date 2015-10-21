@@ -1,5 +1,3 @@
-# Descripción general de las características funcionales
-
 ## En este documento se describen de forma general las características funcionales que componen el proyecto Distribución Distrital CMS, las cuales se han construido con la colaboración de las diferentes Entidades Distritales participantes en este proyecto.
 
 ### 1. Encabezado Institucional:
