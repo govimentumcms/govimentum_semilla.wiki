@@ -36,9 +36,7 @@
 
 ## No incluye
 
-#### El proyecto no incluye los siguientes componentes:
-
-#### Características funcionales contributivas como:
+#### El proyecto no incluye características funcionales contributivas como:
 
 * Galería multimedia 
 
