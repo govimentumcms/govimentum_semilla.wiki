@@ -20,7 +20,7 @@
 
 * Información Institucional
 
-* Noticias (las cuales se deben publicar bajo un esquema workflow- flujo de trabajo contando con los siguientes roles: gestor, editor, publicador)
+* Noticias (las cuales se deben publicar bajo un esquema workflow - flujo de trabajo contando con los siguientes roles: gestor, editor, publicador)
 
 * Slideshow
 
@@ -36,9 +36,9 @@
 
 ## No incluye
 
-#### El proyecto no incluye los siguientes elementos:
+#### El proyecto no incluye los siguientes componentes:
 
-* Características funcionales contributivas como:
+#### Características funcionales contributivas como:
 
 * Galería multimedia 
 
