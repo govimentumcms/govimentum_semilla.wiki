@@ -1,4 +1,4 @@
-## Para ubicar en un lugar visible el nombre de la Entidad, con el logo respectivo (en el caso que aplique), así mismo, ubicar un buscador, el mapa del sitio y los botones para acceder a las redes sociales de la Entidad.
+## Un encabezado institucional para ubicar en un lugar visible el nombre de la Entidad, con el logo respectivo (en el caso que aplique), así mismo, ubicar un buscador, el mapa del sitio y los botones para acceder a las redes sociales de la Entidad.
 
 ### 1. El encabezado institucional a nivel de información debe cumplir con los siguientes requisitos: 
 
