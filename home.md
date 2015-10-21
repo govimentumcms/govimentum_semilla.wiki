@@ -1,47 +1,59 @@
-# Descripción general de las características funcionales
+# INTRODUCCIÓN
 
-## En este documento se describen de forma general las características funcionales que componen el proyecto Distribución Distrital CMS, las cuales se han construido con la colaboración de las diferentes Entidades Distritales participantes en este proyecto.
+#### La Alta Consejería Distrital de TIC es la oficina encargada de asesorar, articular, coordinar y supervisar el uso y apropiación de las Tecnologías de la Información y las Comunicaciones -TIC- en el Distrito para consolidar una ciudad digital enmarcada en la prestación de mejores servicios desde las diferentes entidades hacia la ciudadanía y la construcción de una sociedad del conocimiento. Adicionalmente entre sus funciones tiene dirigir y liderar la formulación, articulación y seguimiento de las políticas y estrategias del Distrito Capital en materia de gobierno en línea, participación ciudadana a través de medios virtuales, transparencia en la gestión y contratación pública, democratización de la información y apropiación social de las Tecnologías de Información y Comunicaciones. Por ello, desde la Alta Consejería Distrital de TIC se propone el desarrollo colaborativo de una distribución distrital CMS que fomente la participación de las Entidades distritales para que las características funcionales que hagan parte de dicha distribución cumplan las necesidades mínimas comunes para la publicación de los contenidos en sus portales web. 
 
-### 1. Encabezado Institucional:
+#### El propósito del proyecto es la construcción de una distribución distrital CMS, la cual permitirá a las Entidades distritales contar con una distribución CMS Drupal con las características funcionales comunes a los portales web distritales entre ellas, encabezado institucional, slideshow, información institucional, noticias, eventos, barra institucional, pie de página y servicio al ciudadano. De tal manera, que en una etapa posterior de desarrollo mediante servicios web se pueda compartir contenidos comunes interoperando entre los portales web que se implementen con dicha distribución distrital CMS.
 
-#### El encabezado institucional incluye todos los criterios definidos en la guía de estilos web 3.0, entre ellos logos, nombre de la Entidad, acceso a redes sociales, buscador, mapa del sitios entre otros.
-         
-### 2. Noticias: 
+## Alcance
 
-#### En las noticias se describe su tipo de contenido y las vistas (listado de noticias, noticias destacadas y detalle de la noticias).
+#### Diseñar, desarrollar y liberar una distribución CMS en Drupal que esté disponible en un repositorio público (red distrital de conectividad) para ser implementada en las diferentes Entidades Distritales. 
 
-### 3. Slideshow:
+## Incluye
 
-#### En el slideshow se describe el tipo de contenido a crear con su respectiva vista. Se podrán asociar noticias, eventos a las imágenes que se presentan en el slideshow. 
+#### El proyecto desarrolló los siguientes componentes:
 
-#### Como sugerencia, por lo general en el slideshow se puede mostrar la información institucional  por tanto se puede fusionar con el encabezado, dando más espacio a las noticias o evitar que el home sea extenso, adicional, durante toda la navegación estarían presentes estas actividades destacadas, la incidencia puede estar en el peso del componente.
+* Tema base 
 
-### 4. Eventos:
+* Características funcionales, las cuales han sido agrupadas de la siguiente manera: características core y características contributivas. En esta fase del proyecto se desarrollan las funcionalidades que hacen parte del core, que hacen parte del producto mínimo viable, las cuales son: 
 
-#### Los eventos se van a presentan en el home del Portal Web a través de un calendario y al seleccionar un evento se puede conocer el detalle del mismo.
+* Encabezado institucional (Nombre de la entidad con sus respectivos logos, mapa del sitio, acceso a redes sociales, buscador básico en el home o página principal del portal web y buscador avanzado en una página interna para filtrar por varios criterios de búsqueda, así facilitar la consulta de los contenidos publicados)
 
-### 5. Proyectos:
+* Información Institucional
 
-#### De los proyectos (ejecutados y/o en ejecución por parte de la Entidad), se muestra la información en detalle y no requiere de una vista de presentación en el home del portal web.
+* Noticias (las cuales se deben publicar bajo un esquema workflow- flujo de trabajo contando con los siguientes roles: gestor, editor, publicador)
 
-### 6. Galería multimedia:
+* Slideshow
 
-#### La galería multimedia va a agrupar el material multimedia (imágenes, vídeos e imágenes) y en el home del portal web permitirá mostrar un slide con imágenes o vídeos destacados.
+* Servicio al ciudadano 
 
-### 7. Información Institucional:
+* Barra institucional 
 
-#### En la característica funcional  Información Institucional se definen los tipos de contenido (Información misional, información básica con documentos relacionados, directorio, convocatorias).
+* Pie de página 
 
-### 8. Barra Institucional: 
+* Eventos
 
-### 9. Pie de página institucional: 
+* Mapa del sitio 
 
-#### Información de contacto e institucional, sitios relacionados y del sector.
+## No incluye
 
-### 10. Sección de preguntas frecuentas:
+#### El proyecto no incluye los siguientes elementos:
 
-#### En la sección de preguntas frecuentes se encuentran agrupadas por categorías, de tal manera, que se presenta la vista del listado de preguntas frecuentes por categoría y posteriormente el detalle de la pregunta frecuente seleccionada.
+* Características funcionales contributivas como:
 
-### 11. Flujo de trabajo para la publicación ágil de contenidos, específicamente noticias. 
+* Galería multimedia 
 
-#### Para la publicación de contenidos en el portal web se empleará un esquema de flujo de trabajo, es decir, que diferentes usuarios con el rol editor puedan ingresar los contenidos deberán se validados para ser publicados.
+* Preguntas frecuentes
+
+* Redes sociales
+
+* Mapa de ubicación
+
+* Migración de contenidos de los portales web del distrito.
+
+* Tratamiento de información a ser migrada, garantizando la calidad de la misma.
+
+* La administración y actualización de los portales web, una vez sea instalada la distribución distrital CMS.
+
+## Metodología de trabajo
+
+#### El desarrollo de la Distribución Distrital CMS se realizó mediante la conformación de grupos de trabajo, quiénes se encargaron de desarrollar e integrar las diversas características funcionales del proyecto.
