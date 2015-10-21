@@ -14,43 +14,43 @@
 
 * Tema base 
 
-* Características funcionales, las cuales han sido agrupadas de la siguiente manera: características core y características contributivas. En esta fase del proyecto se desarrollan las funcionalidades que hacen parte del core, que hacen parte del producto mínimo viable, las cuales son: 
+* Características funcionales, las cuales han sido agrupadas de la siguiente manera: características core y características contributivas. En esta fase del proyecto se desarrollan las funcionalidades que hacen parte del core, que hacen parte del producto mínimo viable, las cuales son:
 
-* Encabezado institucional (Nombre de la entidad con sus respectivos logos, mapa del sitio, acceso a redes sociales, buscador básico en el home o página principal del portal web y buscador avanzado en una página interna para filtrar por varios criterios de búsqueda, así facilitar la consulta de los contenidos publicados)
+    * Encabezado institucional (Nombre de la entidad con sus respectivos logos, mapa del sitio, acceso a redes sociales, buscador básico en el home o página principal del portal web y buscador avanzado en una página interna para filtrar por varios criterios de búsqueda, así facilitar la consulta de los contenidos publicados)
 
-* Información Institucional
+    * Información Institucional
 
-* Noticias (las cuales se deben publicar bajo un esquema workflow - flujo de trabajo contando con los siguientes roles: gestor, editor, publicador)
+    * Noticias (las cuales se deben publicar bajo un esquema workflow - flujo de trabajo contando con los siguientes roles: gestor, editor, publicador)
 
-* Slideshow
+    * Slideshow
 
-* Servicio al ciudadano 
+    * Servicio al ciudadano 
 
-* Barra institucional 
+    * Barra institucional 
 
-* Pie de página 
+    * Pie de página 
 
-* Eventos
+    * Eventos
 
-* Mapa del sitio 
+    * Mapa del sitio 
 
 ## No incluye
 
 #### El proyecto no incluye características funcionales contributivas como:
 
-* Galería multimedia 
+    * Galería multimedia
 
-* Preguntas frecuentes
+    * Preguntas frecuentes
 
-* Redes sociales
+    * Redes sociales
 
-* Mapa de ubicación
+    * Mapa de ubicación
 
-* Migración de contenidos de los portales web del distrito.
+    * Migración de contenidos de los portales web del distrito.
 
-* Tratamiento de información a ser migrada, garantizando la calidad de la misma.
+    * Tratamiento de información a ser migrada, garantizando la calidad de la misma.
 
-* La administración y actualización de los portales web, una vez sea instalada la distribución distrital CMS.
+    * La administración y actualización de los portales web, una vez sea instalada la distribución distrital CMS.
 
 ## Metodología de trabajo
 
