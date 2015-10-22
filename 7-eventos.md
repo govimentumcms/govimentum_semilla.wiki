@@ -147,3 +147,91 @@ Los contenidos implementados están empleados de acuerdo a su especificación (H
    <td>&nbsp;</td>
  </tr>
 </table>
+
+
+### Vista calendario en el día específico. [Tipo IDARTES](http://www.idartes.gov.co/index.php/artedramatico-eventos/day.listevents/2015/10/08/527%7C528%7C529%7C530%7C531%7C532%7C533%7C534%7C535%7C536%7C537%7C538%7C539%7C540%7C541%7C566%7C567%7C568%7C569%7C570)
+
+### 1. Factor perceptible: 
+
+ * Característica Adaptable
+
+  - Proporciona otros medios visuales diferentes al color para transmitir la información ya se negrilla subrayado y otro. Uso de etiquetas: strong, em, ul
+
+  - Todo el texto se puede ajustar hasta un 200% a excepción de subtítulos y las imágenes de texto. Control de Modificacion tamaño de fuente
+
+### 2. Factor operable:
+
+ * Característica accesible por teclado
+
+  - El foco del teclado debe poder moverse y salirse en cualquier punto de cualquier componente.
+
+ * Característica navegable
+
+  - Los encabezados y etiquetas deben describir el tema o propósito atributo title=" "
+
+  - El indicador del foco del teclado debe ser visible a:focus {color:blue;background: yellow}
+
+### 2. Factor comprensible:
+
+ * Característica legible
+
+  - Proporciona un mecanismo para identificar frases y palabras inusuales, expresiones idiomáticas jergas y abreviaturas. <abbr></abbr> abreviaturas
+
+ * Característica predecible
+
+  - Cualquier componente de la página al recibir el foco no cambia el contenido de la página. Comportamiento del foco.
+
+### 3. Factor Robusto:
+
+ * Característica compatible
+
+  - En los contenidos implementados, los elementos están anidados con apertura y cierre de  todas las etiquetas 
+
+  - En los contenidos implementados, los elementos no contienen atributos duplicados 
+
+  - En los contenidos implementados, los elementos no tienen ID repetidos
+Los contenidos implementados están empleados de acuerdo a su especificación (HTML)
+
+  - Los componentes de la interfaz de usuario, el nombre y la función deben estar determinados por software, ademas Los estados, propiedades y valores que puedan ser asignados por el usuario deben ser especificados por software.
+
+### Se específica el código fuente recomendado:
+
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Eventos para el día</title>
+<style>
+.calendar tr td a:focus,
+.calendar tr td:focus{
+outline:solid;
+outline-color:#C0F;
+}
+</style>
+</head>
+
+<body>
+
+<h1>Eventos para el día</h1>
+<table class='calendar' cellspacing="" cellpadding="3" border="1" summary="En esta tabla podrá consultar los eventos del día">
+<tr>
+  <th id="month" class='month' scope="col" colspan="2"> 8 de octubre de 2015 </th>
+</tr>
+<tr>
+  <th id="H" scope="col" abbr="Hora">Hora</th>
+  <th id="N" scope="col" abbr="Nombre de la actividad">Nombre de la actividad</th>
+</tr>
+<tr>
+  <td>08:00am</td>
+  <td><ul>
+<li><a href="" class="mod_events_daylink" title="Consultar esta actividad Cultura en común. San Cristobal">Cultura en común. San Cristobal</a></li>
+</ul></td>
+</tr>
+<tr>
+  <td>06:00pm</td>
+  <td><ul>
+<li><a href="" class="mod_events_daylink" title="Consultar esta actividad Talleres Workshop Vialterna. Danza">Talleres Workshop Vialterna. Danza</a></li>
+<li><a href="" class="mod_events_daylink" title="Consultar esta actividad Payambó. El parque">Payambó. El parque</a></li>
+</ul></td>
+</tr>
+</table>
+</body>
+</html>
