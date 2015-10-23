@@ -29,21 +29,7 @@
 
  * Característica Adaptable
 
-  - Relación entre: Información, Estructura, Comportamiento. 
-
-DOCTYPE
-<html>
-<header><meta name="" content=" ">
-<meta name=" " content=" ">
-<meta name="keywords" content=" ">
-</header>
-<body> 
-<section></section>
-<nav></nav>
-<article></article>
-</body>
-<footer></footer>
-</html>
+  - Relación entre: Información, Estructura, Comportamiento. DOCTYPE.
 
   - Sigue estándares de diseño que permiten la ubicación intuitiva del contenido.
 
@@ -71,7 +57,7 @@ DOCTYPE
 
   - El texto de cada enlace debe ser claro y tener significado por si solo, además debe saber el propósito de un enlace solo con su nombre a menos que este sea ambigüo.
 
-  - Se deben usar encabezados de Sección para organizar el contenido. <h1><h2>…
+  - Se deben usar encabezados de Sección para organizar el contenido.
 
 ### 3. Factor comprensible: 
 
