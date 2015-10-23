@@ -1,8 +1,8 @@
 <h1>Equipo de desarrollo</h1>
 <table class='calendar' cellspacing="" cellpadding="3" border="1" summary="En esta tabla podrá consultar los profesionales que participarón en el desarrollo de la Distribución Distrital CMS">
 <tr>
-  <th id="L" scope="col" abbr="Línea">Línea de desarrollo</th>
-  <th id="P" scope="col" abbr="Perfil">Perfil de los profesionales</th>
+  <th id="L" scope="col" abbr="Línea">LÍNEA DE DESARROLLO</th>
+  <th id="P" scope="col" abbr="Perfil">PERFIL DE LOS PROFESIONALES</th>
 </tr>
 <tr>
   <td>Perfil de instalación</td>
