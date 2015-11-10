@@ -35,7 +35,7 @@
 <tr>
   <td>Diseño gráfico</td>
   <td><ul>
-<li><a href="mailto:jgbernal@alcaldiabogota.gov.co?Subject=DDCMS" target="_top" title="Enviar correo">Jose Bernal. Profesional. ACDTIC.</a></li>
+<li><a href="https://goo.gl/YAHCyS" Subject=DDCMS" target="_blank" title="Ver perfil">Jose Bernal. Profesional. ACDTIC.</a></li>
 <li><a href="mailto:ntarazona@jbb.gov.co?Subject=DDCMS" target="_top" title="Enviar correo">Natalia Tarazona. Profesional. Jardin Botánico de Bogotá.</a></li>
 <li><a href="mailto:adiazc@sdp.gov.co?Subject=DDCMS" target="_top" title="Enviar correo">Alvaro Díaz. Profesional. Secretaría de Planeación.</a></li>
 </ul></td>
@@ -43,7 +43,7 @@
 <tr>
   <td>Accesibilidad Web</td>
   <td><ul>
-<li><a href="mailto:dlprieto@alcaldiabogota.gov.co?Subject=DDCMS" target="_top" title="Enviar correo">Dilia Lucia Prieto Hernández. Profesional. ACDTIC.</a></li>
+<li><a href="https://co.linkedin.com/in/dilialucia" Subject=DDCMS" target="_blank" title="Ver perfil">Dilia Lucia Prieto Hernández. Profesional. ACDTIC.</a></li>
 </ul></td>
 </tr>
 <tr>
