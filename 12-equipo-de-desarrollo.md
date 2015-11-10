@@ -49,7 +49,7 @@
 <tr>
   <td>Documentación QA y técnica</td>
   <td><ul>
-<li><a href="mailto:sproa@alcaldiabogotra.gov.co?Subject=DDCMS" target="_top" title="Enviar correo">Sandra Roa. Profesional. ACDTIC.</a></li>
+<li><a href="https://co.linkedin.com/in/sandra-patricia-roa-rincón-6016bb23" Subject=DDCMS" target="_blank" title="Ver perfil">Sandra Roa. Profesional. ACDTIC.</a></li>
 <li><a href="mailto:giovanny.trujillo@gobiernobogota.gov.co?Subject=DDCMS" target="_top" title="Enviar correo">Guiovanny Trujillo. Profesional. Secretaria de Gobierno.</a></li>
 <li><a href="mailto:armando.parra@idartes.gov.co?Subject=DDCMS" target="_top" title="Enviar correo">Armando Parra. Profesional. IDARTES.</a></li>
 </ul></td>
