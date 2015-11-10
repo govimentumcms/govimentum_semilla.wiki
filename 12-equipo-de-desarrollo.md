@@ -7,14 +7,14 @@
 <tr>
   <td>Perfil de instalación</td>
   <td><ul>
-<li><a href="mailto:fhernandezn@alcaldiabogota.gov.co?Subject=DDCMS" target="_top" title="Enviar correo">Fabián Hernández Nieto. Profesional universitario. ACDTIC.</a></li>
-<li><a href="mailto:ogaravito@sdmujer.gov.co?Subject=DDCMS" target="_top" title="Enviar correo">Olger Garavito. Secretaría de la Mujer.</a></li>
+<li><a href="https://goo.gl/RFTiBU target="_blank" title="Ver perfil">Fabián Hernández Nieto. Profesional universitario. ACDTIC.</a></li>
+<li><a href="https://goo.gl/FfYb5E Subject=DDCMS" target="_blank" title="Ver perfil">Olger Garavito. Secretaría de la Mujer.</a></li>
 </ul></td>
 </tr>
 <tr>
   <td>Características funcionales</td>
   <td><ul>
-<li><a href="mailto:jdtriana@alcaldiabogota.gov.co?Subject=DDCMS" target="_top" title="Enviar correo">David Triana. Profesional. ACDTIC.</a></li>
+<li><a href="https://goo.gl/G4t3ay Subject=DDCMS" target="_blank" title="Ver perfil">David Triana. Profesional. ACDTIC.</a></li>
 <li><a href="mailto:jorge.alvarado@idartes.gov.co?Subject=DDCMS" target="_top" title="Enviar correo">Jorge Alvarado. Profesional. Idartes.</a></li>
 <li><a href="mailto:guillermo.gomez@idartes.gov.co?Subject=DDCMS" target="_top" title="Enviar correo">Guillermo Gómez. Profesional. Idartes.</a></li>
 <li><a href="mailto:afcastillo@alcaldiabogota.gov.co?Subject=DDCMS" target="_top" title="Enviar correo">Andres Felipe Castillo. Profesional. Secretaría General.</a></li>
