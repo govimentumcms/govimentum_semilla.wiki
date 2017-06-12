@@ -30,6 +30,7 @@
 <li><a href="mailto:analistadesarrollo@biblored.gov.co?Subject=DDCMS" target="_top" title="Enviar correo">Javier Puentes. Profesional. Biblo Red.</a></li>
 <li><a href="mailto:webmaster@biblored.gov.co?Subject=DDCMS" target="_top" title="Enviar correo">Sandra Fernandez. Profresional. Biblo Red.</a></li>
 <li><a href="mailto:jose.sanabria@scrd.gov.co?Subject=DDCMS" target="_top" title="Enviar correo">Jose Luis Sanabria. Profesional Secretaría de Cultura.</a></li>
+<li><a href="https://co.linkedin.com/in/johanngarzon" target="_blank" title="Ver perfil Johann Garzon Arenas">Johann Alexander Garzón Arenas. Alta Consejería de TICCDTIC.</a></li>
 </ul></td>
 </tr>
 <tr>
@@ -44,6 +45,7 @@
   <td>Accesibilidad Web</td>
   <td><ul>
 <li><a href="https://co.linkedin.com/in/dilialucia" Subject=DDCMS" target="_blank" title="Ver perfil">Dilia Lucia Prieto Hernández. Profesional. ACDTIC.</a></li>
+<li><a href="https://co.linkedin.com/in/johanngarzon" target="_blank" title="Ver perfil Johann Garzon Arenas">Johann Alexander Garzón Arenas. Alta Consejería de TICCDTIC.</a></li>
 </ul></td>
 </tr>
 <tr>
