@@ -1,57 +1,118 @@
-# INTRODUCCIÓN
+# Acerca de
 
-La [Alta Consejería Distrital de TIC](http://ticbogota.gov.co) es la oficina encargada de asesorar, articular, coordinar y supervisar el uso y apropiación de las Tecnologías de la Información y las Comunicaciones -TIC- en el Distrito para consolidar una ciudad digital enmarcada en la prestación de mejores servicios desde las diferentes entidades hacia la ciudadanía y la construcción de una sociedad del conocimiento. Adicionalmente entre sus funciones tiene dirigir y liderar la formulación, articulación y seguimiento de las políticas y estrategias del Distrito Capital en materia de gobierno en línea, participación ciudadana a través de medios virtuales, transparencia en la gestión y contratación pública, democratización de la información y apropiación social de las Tecnologías de Información y Comunicaciones. Por ello, desde la Alta Consejería Distrital de TIC se propone el desarrollo colaborativo de una distribución distrital CMS que fomente la participación de las Entidades distritales para que las características funcionales que hagan parte de dicha distribución cumplan las necesidades mínimas comunes para la publicación de los contenidos en sus portales web. 
+Govimentum es una distribución basada en el sistema de gestión de contenidos de código abierto Drupal 7, el cual es un producto preconfigurado con el diseño gráfico institucional y funcionalidades de línea base para la gestión de noticias, eventos, carrusel de imágenes, enlaces destacados, contenidos del Estándar de Divulgación y Publicación de Información Pública y el Formulario Electrónico para la Solicitud de Información.
 
-#### El propósito del proyecto es la construcción de una distribución distrital CMS, la cual permitirá a las Entidades distritales contar con una distribución CMS Drupal con las características funcionales comunes a los portales web distritales entre ellas, encabezado institucional, slideshow, información institucional, noticias, eventos, barra institucional, pie de página y servicio al ciudadano. De tal manera, que en una etapa posterior de desarrollo mediante servicios web se pueda compartir contenidos comunes interoperando entre los portales web que se implementen con dicha distribución distrital CMS.
+Govimentum cuenta con varios componentes que conforman la estructura de la línea base de sitios web institucionales que incluye un perfil de instalación que configura de manera automática las principales funcionalidades reduciendo el esfuerzo de implementación en las Entidades Distritales.
 
-## Alcance
+# Empezando a usar Govimentum
 
-#### Diseñar, desarrollar y liberar una distribución CMS en Drupal que esté disponible en un repositorio público (red distrital de conectividad) para ser implementada en las diferentes Entidades Distritales. 
+Govimentum  cuenta  con  dos  repositorios  en  la  plataforma   de   desarrollo   colaborativo   https://gitlab.com,   en   donde  se  aloja  el  código  fuente  del  proyecto:  En  primer  lugar,  govimentum_semilla es un repositorio orientado a desarrolladores puesto que tiene la estructura de submódulos de Git con referencia a los repositorios de las características funcionales que conforman la  Distribución. En  segundo  lugar,  govimentum_releases es  un  repositorio orientado a usuarios finales en donde se consolidan todas las características funcionales y versiones estables del proyecto.
 
-## Incluye
+## Requerimientos técnicos
 
-#### El proyecto desarrolló los siguientes componentes:
+Para instalar Govimentum es necesario contar un ambiente de despliegue con los siguientes requerimientos mínimos
 
-* Tema base 
+* nGinx o Apache2
+* PHP versión 7.2.x
+* MariaDB
+* Drush versión 8.x
+* Git
+* Composer
 
-* [Características funcionales](https://gitlab.com/distribucion_distrital_cms/govimentum_semilla/wikis/2-resumen-caracteristicas-funcionales), las cuales han sido agrupadas de la siguiente manera: características core y características contributivas. En esta fase del proyecto se desarrollan las funcionalidades que hacen parte del core, que hacen parte del producto mínimo viable, las cuales son:
+Leer más: [Requerimientos del sistema de Drupal 7](https://www.drupal.org/docs/7/system-requirements/)
 
-    * [Encabezado institucional](https://gitlab.com/distribucion_distrital_cms/govimentum_semilla/wikis/3-encabezado-institucional) (Nombre de la entidad con sus respectivos logos, mapa del sitio, acceso a redes sociales, buscador básico en el home o página principal del portal web y buscador avanzado en una página interna para filtrar por varios criterios de búsqueda, así facilitar la consulta de los contenidos publicados)
+## Obtener las fuentes del proyecto
 
-    * Información Institucional
+Govimentum cuenta con varias alternativas para obtener el core de Drupal, módulos contribuidos, librerías, parches y características funcionales de la Distribución. Todos estos archivos deben alojarse en el directorio _DocumentRoot_ configurado por el servidor web para procesar este tipo de aplicaciones.
 
-    * [Noticias](https://gitlab.com/distribucion_distrital_cms/govimentum_semilla/wikis/5-noticias) (las cuales se deben publicar bajo un esquema workflow - flujo de trabajo contando con los siguientes roles: gestor, editor, publicador)
+### Usando Git
 
-    * [Slideshow](https://gitlab.com/distribucion_distrital_cms/govimentum_semilla/wikis/4-slide-show)
+Clonar el repositorio _govimentum_semilla_ de la Distribución CMS:
 
-    * [Servicio al ciudadano](https://gitlab.com/distribucion_distrital_cms/govimentum_semilla/wikis/6-servicio-al-ciudadano)
+`git clone git@gitlab.com:DDCMS_Govimentum/govimentum_semilla.git`
 
-    * [Barra institucional](https://gitlab.com/distribucion_distrital_cms/govimentum_semilla/wikis/8-barra-institucional-footer)
+El repositorio govimentum_semilla está compuesto de [varios submodulos de Git](https://gitlab.com/DDCMS_Govimentum/govimentum_semilla/tree/7.x-1.x/www/sites/all/modules/features) por cada una de las _características funcionales_ de Govimentum, excepto por el contenido predeterminado, las cuales están localizadas en el directorio `sites/all/modules/features`. Los subdirectorios de estos módulos estarán vacíos luego de haber sido clonado este repositorio por primera vez como se observa a continuación:
 
-    * [Pie de página](https://gitlab.com/distribucion_distrital_cms/govimentum_semilla/wikis/8-barra-institucional-footer)
+```shell
+ tree sites/all/modules/features
+.
+├── govi_contenido_predeterminado
+│   ├── govi_contenido_predeterminado.features.content.inc
+│   ├── govi_contenido_predeterminado.info
+│   └── govi_contenido_predeterminado.module
+├── govi_contratacion
+├── govi_control
+├── govi_directorio_funcionarios
+├── govi_encabezado_institucional
+├── govi_eventos
+├── govi_informaci_n_institucional
+├── govi_informacion_interes
+├── govi_instrumentos_gestion_info
+├── govi_links_destacados
+├── govi_marco_legal
+├── govi_mecanismos_contacto
+├── govi_noticias
+├── govi_planeacion
+├── govi_presupuesto
+├── govi_servicio_al_ciudadano
+├── govi_slideshow_principal
+├── govi_tramites_servicios
+└── govi_transparencia
+```
 
-    * [Eventos](https://gitlab.com/distribucion_distrital_cms/govimentum_semilla/wikis/7-eventos)
 
-    * Mapa del sitio 
+Para obtener el código de las _características funcionales_ se deben clonar de manera recursiva a través de submodulos de Git (Esta operación solicitará las credenciales de autenticación del usuario por cada uno de los submodulos):
 
-## No incluye
+`git submodule update --remote --recursive --init`
 
-#### El proyecto no incluye características funcionales contributivas como:
+Para evitar que el usuario ingrese sus credenciales para cada uno de los submodulos, se debe configurar Git para almacenar en un cache temporal su nombre de usuario y contraseña, las cuales son utilizadas en las peticiones via https con Gitlab.
 
-* Galería multimedia
+`git config credential.helper 'cache --timeout=300'`
 
-* Preguntas frecuentes
+### Usando Drush
 
-* Redes sociales
+Construir Govimentum mediante la descarga de sus componentes en el directorio `www` 
 
-* Mapa de ubicación
+`drush make https://gitlab.com/DDCMS_Govimentum/govimentum_semilla/raw/7.x-1.x/govimentum_https.make www`
 
-* Migración de contenidos de los portales web del distrito.
+Construir Govimentum sobre una instalación de Drupal existente en el directorio `www`
 
-* Tratamiento de información a ser migrada, garantizando la calidad de la misma.
+`drush make https://gitlab.com/DDCMS_Govimentum/govimentum_semilla/raw/7.x-1.x/govimentum_https.make www  --no-core`
 
-* La administración y actualización de los portales web, una vez sea instalada la distribución distrital CMS.
+### Proceso de instalación
 
-## Metodología de trabajo
+La instalación de Govimentum es un proceso guiado de 6 pasos que facilita al webmaster de cada Entidad la implementación de un sitio web institucional. Este componente automatiza la configuración de módulos contribuidos, características funcionales, interfaces gráficas y demás componentes de la Distribución. 
 
-#### El desarrollo de la Distribución Distrital CMS se realizó mediante la conformación de [grupos de trabajo](https://gitlab.com/distribucion_distrital_cms/govimentum_semilla/wikis/12-equipo-de-desarrollo), quiénes se encargaron de desarrollar e integrar las diversas características funcionales del proyecto.
+* Paso 1: Configuración de la conexión con la base de datos
+* Paso 2: Instalación de la línea base de Drupal con los módulos del perfil de instalación Standard
+* Paso 3: Configuración de la información del sitio web, ej: Nombre del sitio, usuario administrador, localización y zona horaria, contenido de ejemplo (Opcional), parámetros de conexión a través de proxy (Opcional).
+* Paso 4: Selección del sector administrativo al cual pertenece el sitio web inistitucional
+* Paso 5: Instalación de los módulos y dependencias de las característicasd funcionales de Govimentum
+* Paso 6: Instalación de las características funcionales de Govimentum
+
+# Características funcionales
+
+En Drupal, las características funcionales son gestionadas por el módulo Features, el cual provee un mecanismo para la gestión de la configuración de los componentes estructurales de un sitio web como: tipos de contenido, campos, vocabularios, menús, etc. En Govimentum las características funcionales implementan los casos de uso de las noticias, eventos, enlaces destacados, categorías de información del estándar de divulgación y publicación de información pública, entre otros tantos.
+
+* Gestor de noticias
+* Gestor de eventos
+* Gestor de carrusel de imágenes
+* Gestor de enlaces destacados
+* Mecanismos de contacto
+* Información de interés
+* Estructura orgánica y talento humano
+* Normatividad
+* Presupuesto
+* Planeación
+* Control
+* Contratación
+* Trámites y servicios
+* Instrumentos de gestión de la información pública
+* Formulario electrónico de solicitud de información
+
+
+# Tema base _govi_tema_
+
+La línea base de diseño gráfico de Govimentum toma como referencia el manual de imagen institucional de la actual administración distrital. Aunque estos lineamientos se enfocan principalmente en el manejo del color y las tipografías, el Tema de Drupal de la Distribución, incluye los estilos gráficos, diagramación e iconografías de los elementos web que componen las secciones y páginas de un sitio web institucional a partir de un diseño básico que puede ser modificado por las entidades, si así lo requieren, para alcanzar sus requerimientos de presentación visual.
+
+Leer más: [Visualización de secciónes de página y principales bloques de contenido](http://govimentum.bogota.gov.co/content/regiones)
