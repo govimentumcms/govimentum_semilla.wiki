@@ -1,32 +1,62 @@
-## Publicar noticias en el portal web para comunicar a los visitantes del Portal Web las noticias de la Entidad.
+# Gestor de noticias
 
-### Las noticias a publicar deben cumplir los siguientes criterios:
+El propósito de esta característica funcional es el de proveer a las oficinas de comunicaciones de una herramienta que les permita gestionar contenido de noticias enriquecido con múltiples imágenes destacadas, texto principal (lead), cuerpo noticias, enlaces y archivos adjuntos
 
-- Título.
+## Roles de usuarios
 
-- Lead.
+* Administrador
+* Gestor de contenido
+* Ciudadano
 
-- Multimedia (Fotografía y/o vídeo y/o audio). Las fotos deben solicitar por obligación el pie de página de la imagen.
+## Historias de usuario
 
-- Fecha de creación
+| Como | Yo quiero | Para |
+| ---  | --------- | ---- |
+| Administrador | Crear, editar, eliminar y ver noticias | gestionar y comunicar a los visitantes del Portal Web las información de interés de la Entidad|
 
-- Descripción o cuerpo de la noticia.
+### Criterios de aceptación
 
-- Palabras claves, metadatos, etiquetas o tag
+El tipo de contenido `Noticia` debe tener la siguiente estructura de campos:
 
-- Autor
+* `Título` (*)
+* `Fecha de publicación` (*)
+* `Texto lead` (*)
+* `Imágenes destacadas`
+* `Cuerpo` (*)
+* `Palabras clave, o etiquetas`
+* `Archivos adjuntos`
+* `Enlace`
+* `Autor` (**)
+* `Destacar` (**)
 
-- Adjunto 
+**Nota:** Los campos marcados con (*) son obligatorios
 
-- Destacada (lista de selección (principal ó secundaria)) 
+**Nota:** Los campos marcados con (**) son obtenidos por la configuración del sistema 
 
-- Fecha de publicación. 
+| Como | Yo quiero | Para |
+| ---  | --------- | ---- |
+| Ciudadano | Ver noticias destacadas, lista y detalle | Conocer y compartir en redes sociales la información de interés de la Entidad|
 
-- Mostrar una sección para adjuntar archivos relacionados con la noticia (pdf, doc, odt, etc)
+### Criterios de aceptación
 
-### En la parte superior se debe visualizar los botones para ampliar  y disminuir el tamaño de la fuente de la letra de la noticia,  botón para imprimir la noticia y botón para compartir por correo electrónico, redes sociales  y si es un móvil incluir whatsapp.
+#### Bloque de Noticias destacadas
 
-### Así mismo, en la parte superior se ubican los íconos de redes sociales (facebook, twitter, google+) para compartir la noticia.
+* En la página principal o el Home del Portal Web se presenta una noticia destacada principal, cuyo tamaño de `imagen destacada` es 310x140 px acompañada de los campos `titulo` y `texto lead`. Para conocer su detalle se debe seleccionar el titulo de la noticia o la imagen.
+* En la página principal o el Home del Portal Web se presenta además un listado de (3) noticias destacadas secundarias. cuya `imagen destacada` en miniatura mide 70x70 px, que a su vez presenta el `texto lead`. Para conocer su detalle se debe seleccionar el titulo de la noticia o la imagen.
+
+#### Página lista de noticias
+
+* En la página de noticias del Portal Web, se debe visualizar un listado de noticias. En ada una de ellas se muestra el `título` y `texto lead` con un hipervínculo para conocer su detalle. 
+* Se mostrará máximo 10 de items de noticias controladas por paginador.
+* Esta página cuenta con un bloque para filtrar noticias por `titulo`, y `fecha de publicación`
+
+#### Página detalle de la noticia 
+
+* En el detalle de la noticia se debe observar el `título`, `autor`, la `fecha de publicación`, el `texto lead`, la `imagen` ( si existe) se visualiza a través de un slide, el `cuerpo`, las `palabras claves`, `archivos adjuntos` y un `enlace` con temas relacionados.  
+* En la parte superior se debe visualizar los botones para ampliar  y disminuir el tamaño de la fuente de la letra de la noticia,  botón para imprimir la noticia y botón para compartir por correo electrónico, redes sociales  y si es un móvil incluir whatsapp.
+* Así mismo, en la parte superior se ubican los íconos de redes sociales (facebook, twitter, google+) para compartir la noticia.
+* En la parte final del detalle de la noticia se debe mostrar una lista de los enlaces a  noticias relacionadas. 
+
 
 
 ## Accesibilidad web
