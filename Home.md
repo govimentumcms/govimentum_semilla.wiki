@@ -94,7 +94,7 @@ La instalación de Govimentum es un proceso guiado de 6 pasos que facilita al we
 
 En Drupal, las características funcionales son gestionadas por el módulo Features, el cual provee un mecanismo para la gestión de la configuración de los componentes estructurales de un sitio web como: tipos de contenido, campos, vocabularios, menús, etc. En Govimentum las características funcionales implementan los casos de uso de las noticias, eventos, enlaces destacados, categorías de información del estándar de divulgación y publicación de información pública, entre otros tantos.
 
-* Gestor de noticias
+* [Gestor de noticias](Caracteristicas Funcionales/Gestor de noticias)
 * Gestor de eventos
 * Gestor de carrusel de imágenes
 * Gestor de enlaces destacados
