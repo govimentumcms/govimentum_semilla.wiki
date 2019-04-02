@@ -12,7 +12,7 @@ El propósito de esta característica funcional es el de proveer a las oficinas 
 
 | Como | Yo quiero | Para |
 | ---  | --------- | ---- |
-| Administrador | Crear, editar, eliminar y ver noticias | gestionar y comunicar a los visitantes del Portal Web las información de interés de la Entidad|
+| Administrador, Gestor de contenido | Crear, editar, eliminar y ver noticias | gestionar y comunicar a los visitantes del Portal Web las información de interés de la Entidad|
 
 ### Criterios de aceptación
 
