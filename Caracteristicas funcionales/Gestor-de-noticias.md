@@ -61,7 +61,7 @@ El tipo de contenido `Noticia` debe tener la siguiente estructura de campos:
 ### Criterios de terminación
 
 * [Accesibilidad web](/Accesibilidad+web)
-* Diseño responsivo
+* [Diseño responsivo](https://purecss.io/grids/)
 * Navegación consistente en urls, breadcrumbs y contexto
 
 
