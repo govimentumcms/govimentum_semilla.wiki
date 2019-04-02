@@ -122,4 +122,4 @@ Leer más: [Visualización de secciónes de página y principales bloques de con
 
 Como parte de los criterios de terminación de las características funcionales de Govimentum en la especificación de requerimientos del proyecto, se incluyeron validaciones de accesibilidad en los factores: perceptible, comprensible, operable y robusto, definidos a través de los lineamientos del Web Content Accessibility Group 2.0 y específicamente de la Norma Técnica Colombiana NTC 5854. Con lo anterior se asegura que la implementación de las interfaces gráficas y componentes web del producto alcancen un mayor nivel de conformidad con respecto a la norma.
 
-Leer más: [Criterios de accesibilidad web](/Home/Accesibilidad+web)
+Leer más: [Criterios de accesibilidad web](/Accesibilidad+web)
