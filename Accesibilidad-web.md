@@ -33,6 +33,7 @@
  * **Característica legible**
 
    * Proporciona detección por software del idioma en partes de un contenido (palabras, frases). `lang="es"`
+   * Proporciona un mecanismo para identificar frases y palabras inusuales, expresiones idiomáticas jergas y abreviaturas mediante la etiqueta `<abbr></abbr>`.
 
  * **Característica predecible**
 
