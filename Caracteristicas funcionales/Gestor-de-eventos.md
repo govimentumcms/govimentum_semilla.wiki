@@ -37,7 +37,7 @@ El tipo de contenido `2.6 Calendario de actividades` debe tener la siguiente est
 
 | Como | Yo quiero | Para |
 | ---  | --------- | ---- |
-| Ciudadano | Ver el calendatio de actividades destacadas de la Entidad mediante un bloque destacadp, lista y detalle | Conocer la información de interés publicada por la Entidad|
+| Ciudadano | Ver el calendario de actividades destacadas de la Entidad mediante un bloque destacado, lista y detalle | Conocer la información de interés publicada por la Entidad|
 
 ### Criterios de aceptación
 
