@@ -1,4 +1,4 @@
-# Gestor de noticias
+<!-- --- title: Gestor de noticias -->
 
 El propósito de esta característica funcional es el de proveer a las oficinas de comunicaciones de una herramienta que les permita gestionar contenido de noticias enriquecido con múltiples imágenes destacadas, texto principal (lead), cuerpo noticias, enlaces y archivos adjuntos
 
