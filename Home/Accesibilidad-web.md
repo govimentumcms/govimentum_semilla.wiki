@@ -1,4 +1,4 @@
-<!-- --- title: Accesibilidad web -->
+<!-- --- title: Criterios de Accesibilidad web -->
 
 ## 1. Factor perceptible: 
 
