@@ -117,3 +117,9 @@ En Drupal, las características funcionales son gestionadas por el módulo Featu
 La línea base de diseño gráfico de Govimentum toma como referencia el manual de imagen institucional de la actual administración distrital. Aunque estos lineamientos se enfocan principalmente en el manejo del color y las tipografías, el Tema de Drupal de la Distribución, incluye los estilos gráficos, diagramación e iconografías de los elementos web que componen las secciones y páginas de un sitio web institucional a partir de un diseño básico que puede ser modificado por las entidades, si así lo requieren, para alcanzar sus requerimientos de presentación visual.
 
 Leer más: [Visualización de secciónes de página y principales bloques de contenido](http://govimentum.bogota.gov.co/content/regiones)
+
+## Accesibilidad web
+
+Como parte de los criterios de terminación de las características funcionales de Govimentum en la especificación de requerimientos del proyecto, se incluyeron validaciones de accesibilidad en los factores: perceptible, comprensible, operable y robusto, definidos a través de los lineamientos del Web Content Accessibility Group 2.0 y específicamente de la Norma Técnica Colombiana NTC 5854. Con lo anterior se asegura que la implementación de las interfaces gráficas y componentes web del producto alcancen un mayor nivel de conformidad con respecto a la norma.
+
+Leer más: [Criterios de accesibilidad web](/Home/Accesibilidad+web)
