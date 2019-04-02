@@ -1,3 +1,6 @@
+<!-- --- title: Calendario de actividades -->
+
+
 Esta característica funcional incluye campos que brindan una amplia descripción de los eventos de la Entidad tales como: fecha de inicio, fecha fin, carrusel de imágenes, enlaces externos, noticias relacionadas, entre otros.
 
 ## Roles de usuarios
