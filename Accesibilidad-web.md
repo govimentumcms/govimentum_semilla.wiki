@@ -1,6 +1,6 @@
 <!-- --- title: Criterios de Accesibilidad web -->
 
-## 1. Factor perceptible: 
+## 1. Factor perceptible
 
  * **Característica Alternativas textuales**
   - Usa listas reales o las simula de manera correcta
@@ -15,7 +15,7 @@
   - En la presentación visual de los bloques el texto no debe estar justificado. evitar: `text-align: justify`
   - En la presentación visual de los bloques el interlineado debe  ser al menos de espacio y medio dentro de los párrafos y el espacio entre párrafos 1,5 mayor que el interlineado.
 
-## 2. Factor operable:
+## 2. Factor operable
 
  * **Característica accesible por teclado**
 
@@ -28,7 +28,7 @@
   - El texto de cada enlace debe ser claro y tener significado por si solo, además debe saber el propósito de un enlace solo con su nombre a menos que este sea ambiguo mediabte el atributo `title`
   - Se deben usar encabezados de sección para organizar el contenido.
 
-## 3. Factor comprensible:
+## 3. Factor comprensible
 
  * **Característica legible**
 
@@ -38,7 +38,7 @@
 
  - Cualquier componente de la página al recibir el foco no cambia el contenido de la página. Comportamiento del foco
 
-## 4. Factor Robusto:
+## 4. Factor Robusto
 
  * **Característica compatible**
 
