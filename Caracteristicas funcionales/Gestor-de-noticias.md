@@ -56,3 +56,10 @@ El tipo de contenido `Noticia` debe tener la siguiente estructura de campos:
 * En la parte superior se debe visualizar los botones para ampliar  y disminuir el tamaño de la fuente de la letra de la noticia,  botón para imprimir la noticia y botón para compartir por correo electrónico, redes sociales  y si es un móvil incluir whatsapp.
 * Así mismo, en la parte superior se ubican los íconos de redes sociales (facebook, twitter, google+) para compartir la noticia.
 * En la parte final del detalle de la noticia se debe mostrar una lista de los enlaces a  noticias relacionadas. 
+
+
+### Criterios de terminación
+
+* [Accesibilidad web](/Accesibilidad+web)
+* Diseño responsivo
+* Navegación consistente en urls, breadcrumbs y contexto
