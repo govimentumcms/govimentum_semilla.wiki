@@ -1,3 +1,5 @@
+<!-- --- title: Carrusel de imágenes -->
+
 Esta carcterística funcional implementa un slideshow de imágenes destacadas en la página de inicio del sitio web de la Entidad las cuales pueden enlazarse con páginas internas o externas.
 
 ## Roles de usuarios
@@ -30,7 +32,7 @@ El tipo de contenido `Slideshow principal` debe tener la siguiente estructura de
 
 ### Criterios de aceptación 
 
-En el Home del portal se debe presentar un carrusel de imágenes destacadas con `descripción` textual opcional y `título` como texto alternativo. Los enlaces externos deben abrir en una nueba pestaña para no sacar del contexto de navegación al usuario. Asimismo, el usuario debe poder pausar cualquier contenido que se mueva, parpadee, desplaza y que dure mas de 5 segundos, o que actualice automáticamente. Control de tiempo (detener / reproducir). El estado inicial del carrusel es detenido.
+En el Home del portal se debe presentar un carrusel de imágenes destacadas con `descripción` textual opcional y `título` como texto alternativo. Los enlaces externos deben abrir en una nueba pestaña para no sacar del contexto de navegación al usuario. Asimismo, el usuario debe disponder de controles para pausar cualquier el contenido en desplazamiento, o que actualice automáticamente. Control de tiempo (detener / reproducir). El estado inicial del carrusel es detenido.
 
 ## Accesibilidad web
 
