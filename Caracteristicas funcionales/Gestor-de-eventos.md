@@ -57,7 +57,7 @@ En el calendario, si el evento ya se ha realizado, el día se debe observar en t
 
 En esta página se debe observar el Nombre, la `imágen destacada` que en caso de ser mayor a una se visualiza a través de un slide, `Fecha y hora` de inicio y de finalización, `Lugar`, `Información de contacto`, botón al formulario de `Inscripción` (de ser necesario), la `Descripción`, listado de enlaces de noticias relacionadas o `Antecedentes`, `Palabras clave`, y una lista de `Videos` de youtube con sus imágenes miniatura.  
 
-En la parte inferior se debe visualizar los botones para ampliar  y disminuir el tamaño de la fuente de la letra del evento, un  botón para imprimir el evento y botón para enviarlo por correo electrónico.
+En la parte inferior se deben visualizar los botones para ampliar  y disminuir el tamaño de la fuente de la letra del evento, un  botón para imprimir el evento y botón para enviarlo por correo electrónico.
 
 ### Criterios de terminación
 
