@@ -75,7 +75,7 @@ El tipo de contenido `Noticia` debe tener la siguiente estructura de campos:
 | Fecha de publicación  | 12 Char                       |  Si            | Fecha (date)              | Popup desplegable con el formato dd/mm/aaaa           |
 | Texto lead            | 500 char                      | Si             | Area de texto (textarea)  | Alfanumérico con texto enriquecido formato HTML       |
 | Imagenes destacadas   | 400 Kb                        | No             | Imagen (image)            | Acepta los formatos: png, jpg, gif                    |
-| Cuerpo                |                               | Si             | Body                      | Alfanumérico con texto enriquecido formato HTML       |
+| Cuerpo                |                               | Si             | Area de texto (textarea)  | Alfanumérico con texto enriquecido formato HTML       |
 | Archivos adjuntos     |  10 archivos 2 MB por archivo | No             | Archivo (File)            | Acepta formatos: pfd, doc, docx, odt, xls, xlsx, zip  |
 | Enlace                |                               | No             | Enlace (Link)             | URL Absoluta, abrir enlace en nueva página            |
 
