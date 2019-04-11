@@ -83,7 +83,7 @@ En la parte inferior se deben visualizar los botones para ampliar  y disminuir e
 | Información de contacto | 150 char | Si             | Área de texto (textarea)            |  Alfanumérico con texto plano |
 | Palabras clave | Sin límite de valores | Si             | Término de referencia (Term reference)           |  Widget de autocompletado a partir del vocabulario (Eventos Palabras Clave) |
 | Inscripción | 150 char | No             | Enlace (Link)           | Validación de URL Absoluta, abre en una nueva ventana,  |
-| Video                | 4 Registros                          | No             | Video de youtube (Youtube video)             | Recibe la url del un video en la plataforma youtube          |
+| Video                | 4 Registros                          | No             | Video de youtube (Youtube video)             | Recibe la URL absoluta de un video en la plataforma youtube.com          |
 
 #### Vocabulario: Eventos frecuencia
 
