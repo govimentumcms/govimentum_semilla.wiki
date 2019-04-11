@@ -99,7 +99,7 @@ En Drupal, las características funcionales son gestionadas por el módulo Featu
 * [Gestor de noticias](Caracteristicas Funcionales/Gestor de noticias)
 * [Gestor de eventos](Caracteristicas+funcionales/Gestor-de-eventos)
 * [Gestor de carrusel de imágenes](Caracteristicas+funcionales/Gestor-de-carrusel-de-imagenes)
-* Gestor de enlaces destacados
+* [Gestor de enlaces destacados](Caracteristicas+funcionales/Gestor-de-enlaces-destacados)
 * Mecanismos de contacto
 * Información de interés
 * Estructura orgánica y talento humano
