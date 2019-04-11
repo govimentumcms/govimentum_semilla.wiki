@@ -74,16 +74,25 @@ En la parte inferior se deben visualizar los botones para ampliar  y disminuir e
 |  Nombre               | 150 char                      | Si             | Caja de texto (textfield) | Alfanumérico con texto plano                          |
 |  Lugar                | 150 char                      | Si             | Término de referencia (Term reference)| Término de referencia del Vocabulario (Eventos lugares) con control de autocompletado|                     
 |  Fecha                | Sin límite de registros c/u de 12 Char| Si | Fecha (date)| Popup desplegable con el formato dd/mm/aaaa que recoge fecha de finalización|
-|  Frecuencia           | 150 Char                       | Si             | Término de referencia (Term reference)| Término de referencia del Vocabulario (Eventos frecuencia) con control de selector|
+|  Frecuencia           | 150 Char                       | No             | Término de referencia (Term reference)| Término de referencia del Vocabulario (Eventos frecuencia) con control de selector|
 |  Descripción          | 1024 Char                       | Si             | Fecha (date)              | Popup desplegable con el formato dd/mm/aaaa           |
-| Boletería             | 500 char                      | Si             | Área de texto (textarea)  | Alfanumérico con texto enriquecido formato HTML       |
+| Boletería             | 500 char                      | No             | Área de texto (textarea)  | Alfanumérico con texto enriquecido formato HTML       |
 | Imagenes destacadas   | 400 Kb                        | No             | Imagen (image)            | Acepta los formatos: png, jpg, gif; Resolución minima de la imagen 310x204px y atributos título y texto alternativo|
-| Contenidos relacionados | Sin límite de registros     | Si             | Referencia a Entidad (Entity Reference)  | Widget de autocompletado para obtener y relacionar contenidos de eventos y noticias |
+| Contenidos relacionados | Sin límite de registros     | No             | Referencia a Entidad (Entity Reference)  | Widget de autocompletado para obtener y relacionar contenidos de eventos y noticias |
 | Archivos adjuntos     |  10 archivos 2 MB por archivo | No             | Archivo (File)            |  Acepta formatos: pfd, doc, docx, odt, xls, xlsx, zip |
-| Información de contacto | 150 char | No             | Área de texto (textarea)            |  Alfanumérico con texto plano |
+| Información de contacto | 150 char | Si             | Área de texto (textarea)            |  Alfanumérico con texto plano |
 | Palabras clave | Sin límite de valores | Si             | Término de referencia (Term reference)           |  Widget de autocompletado a partir del vocabulario (Eventos Palabras Clave) |
 | Inscripción | 150 char | No             | Enlace (Link)           | Validación de URL Absoluta, abre en una nueva ventana,  |
 | Video                | 4 Registros                          | No             | Video de youtube (Youtube video)             | Recibe la url del un video en la plataforma youtube          |
+
+#### Vocabulario: Eventos frecuencia
+
+Lista de términos predeterminados
+
+* Anual
+* Diaria
+* Mensual
+* Semanal
 
 ### Marcado recomendado para bloque del calendario de eventos 
 ```html
