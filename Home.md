@@ -69,7 +69,7 @@ Para obtener el código de las _características funcionales_ se deben clonar de
 
 Para evitar que el usuario ingrese sus credenciales para cada uno de los submodulos, se debe configurar Git para almacenar en un cache temporal su nombre de usuario y contraseña, las cuales son utilizadas en las peticiones via https con Gitlab.
 
-`git config credential.helper 'cache --timeout=300'`
+`git config --global credential.helper 'cache --timeout=300'`
 
 #### Usando Drush
 
@@ -100,7 +100,7 @@ En Drupal, las características funcionales son gestionadas por el módulo Featu
 * [Gestor de eventos](Caracteristicas+funcionales/Gestor-de-eventos)
 * [Gestor de carrusel de imágenes](Caracteristicas+funcionales/Gestor-de-carrusel-de-imagenes)
 * [Gestor de enlaces destacados](Caracteristicas+funcionales/Gestor-de-enlaces-destacados)
-* Mecanismos de contacto
+* [Mecanismos de contacto](Caracteristicas+funcionales/Mecanismos-de-contacto)
 * Información de interés
 * Estructura orgánica y talento humano
 * Normatividad
