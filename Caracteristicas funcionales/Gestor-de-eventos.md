@@ -79,11 +79,11 @@ En la parte inferior se deben visualizar los botones para ampliar  y disminuir e
 | Boletería             | 500 char                      | No             | Área de texto (textarea)  | Alfanumérico con texto enriquecido formato HTML       |
 | Imagenes destacadas   | 400 Kb                        | No             | Imagen (image)            | Acepta los formatos: png, jpg, gif; Resolución minima de la imagen 310x204px y atributos título y texto alternativo|
 | Contenidos relacionados | Sin límite de registros     | No             | Referencia a Entidad (Entity Reference)  | Widget de autocompletado para obtener y relacionar contenidos de eventos y noticias |
-| Archivos adjuntos     |  10 archivos 2 MB por archivo | No             | Archivo (File)            |  Acepta formatos: pfd, doc, docx, odt, xls, xlsx, zip |
+| Archivos adjuntos     |  10 archivos 2 MB por archivo | No             | Archivo (File)            |  Acepta formatos: pdf, doc, docx, odt, xls, xlsx, zip |
 | Información de contacto | 150 char | Si             | Área de texto (textarea)            |  Alfanumérico con texto plano |
 | Palabras clave | Sin límite de valores | Si             | Término de referencia (Term reference)           |  Widget de autocompletado a partir del vocabulario (Eventos Palabras Clave) |
 | Inscripción | 150 char | No             | Enlace (Link)           | Validación de URL Absoluta, abre en una nueva ventana,  |
-| Video                | 4 Registros                          | No             | Video de youtube (Youtube video)             | Recibe la URL absoluta de un video en la plataforma youtube.com          |
+| Video                | 4 registros                          | No             | Video de youtube (Youtube video)             | Recibe la URL absoluta de un video en la plataforma youtube.com          |
 
 #### Vocabulario: Eventos frecuencia
 
