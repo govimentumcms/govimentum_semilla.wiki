@@ -51,3 +51,19 @@ Este bloque cuenta con máximo 5 enlaces que presentan el `titulo` del enlace y 
 * [Accesibilidad web](/Accesibilidad+web)
 * [Diseño responsivo](https://purecss.io/grids/)
 * Navegación consistente en urls, breadcrumbs y contexto
+
+### Estructura de datos
+
+#### Tipo de contenido: Enlace destacado
+
+| Nombre de la etiqueta | Tamaño del campo              | Obligatoriedad | Tipo de campo             | Validación del campo                                  |
+|-----------------------|-------------------------------|----------------|---------------------------|-------------------------------------------------------|
+|  Título               | 150 char                      | Si             | Caja de texto (textfield) | Alfanumérico con texto plano                          |
+| URL                |                               | Si             | Enlace (Link)             | URL Absoluta, abrir enlace en nueva página            |
+| Presentación del enlace   | N.A                       |  N.A            | Grupo (Fieldset)         | Grupo de campos con comportamiento colapsible          |
+| - Tipo de enlace         | N.A                      | Si             | Selector (List)  | Selector de lista con los valores: * N/A, * Primario y * Secundario. Controla campos dependientes      |
+| - Imagen   | 400 Kb                        | Si             | Imagen (image) [Condicional][Primario]            | Acepta los formatos: png, jpg, gif, jpeg. Resolución máxima: 309x70px, atributo de texto alternativo                    |
+| - Titulo parte 1                | 29 Char                              | Si              | Cuadro de texto (textfield) [Condicional][Primario] | Alfanumérico con texto plano       |
+| - Titulo parte 1                | 29 Char                              | Si             | Cuadro de texto (textfield) [Condicional][Primario] | Alfanumérico con texto plano       |
+| - Color del enlace     |  N.A | Si             | Color (Color field) [Condicional][Secundario]            | Selector de color con los valores predeterminados #0080ff, #a300d9, #ffbf00, #008c69, #ff4000, #9999ff.  |
+
