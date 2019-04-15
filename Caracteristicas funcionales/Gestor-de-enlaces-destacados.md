@@ -61,9 +61,9 @@ Este bloque cuenta con máximo 5 enlaces que presentan el `titulo` del enlace y 
 |  Título               | 150 char                      | Si             | Caja de texto (textfield) | Alfanumérico con texto plano                          |
 | URL                |                               | Si             | Enlace (Link)             | URL Absoluta, abrir enlace en nueva página            |
 | Presentación del enlace   | N.A                       |  N.A            | Grupo (Fieldset)         | Grupo de campos con comportamiento colapsible          |
-| - Tipo de enlace         | N.A                      | Si             | Selector (List)  | Selector de lista con los valores: * N/A, * Primario y * Secundario. Controla campos dependientes      |
-| - Imagen   | 400 Kb                        | Si             | Imagen (image) [Condicional][Primario]            | Acepta los formatos: png, jpg, gif, jpeg. Resolución máxima: 309x70px, atributo de texto alternativo                    |
-| - Titulo parte 1                | 29 Char                              | Si              | Cuadro de texto (textfield) [Condicional][Primario] | Alfanumérico con texto plano       |
-| - Titulo parte 2                | 29 Char                              | Si             | Cuadro de texto (textfield) [Condicional][Primario] | Alfanumérico con texto plano       |
-| - Color del enlace     |  N.A | Si             | Color (Color field) [Condicional][Secundario]            | Selector de color con los valores predeterminados #0080ff, #a300d9, #ffbf00, #008c69, #ff4000, #9999ff.  |
+| -- Tipo de enlace         | N.A                      | Si             | Selector (List)  | Selector de lista con los valores: * N/A, * Primario y * Secundario. Controla campos dependientes      |
+| -- Imagen   | 400 Kb                        | Si             | Imagen (image) [Condicional][Primario]            | Acepta los formatos: png, jpg, gif, jpeg. Resolución máxima: 309x70px, atributo de texto alternativo                    |
+| -- Titulo parte 1                | 29 Char                              | Si              | Cuadro de texto (textfield) [Condicional][Primario] | Alfanumérico con texto plano       |
+| -- Titulo parte 2                | 29 Char                              | Si             | Cuadro de texto (textfield) [Condicional][Primario] | Alfanumérico con texto plano       |
+| -- Color del enlace     |  N.A | Si             | Color (Color field) [Condicional][Secundario]            | Selector de color con los valores predeterminados #0080ff, #a300d9, #ffbf00, #008c69, #ff4000, #9999ff.  |
 
