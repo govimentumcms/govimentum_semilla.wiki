@@ -41,3 +41,14 @@ En el Home del portal se debe presentar un carrusel de imágenes destacadas con 
 * [Accesibilidad web](/Accesibilidad+web)
 * [Diseño responsivo](https://purecss.io/grids/)
 * Navegación consistente en urls, breadcrumbs y contexto
+
+### Estructura de datos
+
+#### Tipo de contenido: Slideshow principal
+
+| Nombre de la etiqueta | Tamaño del campo              | Obligatoriedad | Tipo de campo             | Validación del campo                                  |
+|-----------------------|-------------------------------|----------------|---------------------------|-------------------------------------------------------|
+| Nombre                | 150 char                      | Si             | Caja de texto (textfield) | Alfanumérico con texto plano                          |
+| Descripción                |                               | No             | Area de texto (textarea)  | Alfanumérico con texto enriquecido formato HTML  |
+| Banner destacado              | 2MB                       | Si             | Imagen (image)            | Acepta los formatos: png, jpg, gif. , resolución mínima de imágen: 970x270, atributo de texto alternativo habilitado                    |
+| Enlace                |                               | No             | Enlace (Link)             | URL Absoluta            |
