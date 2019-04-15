@@ -29,8 +29,8 @@ El tipo de contenido `Enlace destacado` debe contener la siguiente estructura de
 
 Esta sección permite la gestión de enlaces de Primarios y Secundarios dependiendo de la selección del administrador durante la creación del contenido, por lo tanto, se debe describir de manera clara la forma en que el contenido se presenta de acuerdo con la configuración definida por el usuario.
 
-**Nota:** Los campos marcados con (*) son obligatorios
-**Nota:** Los campos marcados con (**) cuentan con una clasificación de términos o lista de opciones
+**Nota:** Los campos marcados con * son obligatorios
+**Nota:** Los campos marcados con ** cuentan con una clasificación de términos o lista de opciones
 
 | Como | Yo quiero | Para |
 | ---  | --------- | ---- |
