@@ -42,7 +42,7 @@ El tipo de contenido `1. Mecanismos de contacto` debe tener la siguiente estruct
 
 #### Página sede principal
 
-Esta página presenta de manera organizada los campos: `Dirección`, `Teléfono`, `Fax`, `Línea Gratuita`, `Correo electrónico institucional`, `Correo electrónico de notificaciones judiciales`, `Horario de atención`, `Departamento`, `Ciudad` y `Código postal`. Incluye un enlace llamado "Ver Mapa" que presenta en forma de popup la georrefernciación de la sede a través del visor de mapas del servicio del código postal de Colombia. Este se obtiene a partir del campo `Enlace a mapa`.
+Esta página presenta de manera organizada los campos: `Dirección`, `Teléfono`, `Fax`, `Línea Gratuita`, `Correo electrónico institucional`, `Correo electrónico de notificaciones judiciales`, `Horario de atención`, `Departamento`, `Ciudad` y `Código postal`. Incluye un enlace llamado "Ver Mapa" que presenta en forma de popup la georrefernciación de la sede a través del visor de mapas embebido del servicio del código postal de Colombia. Este se obtiene a partir del campo `Enlace a mapa`.
 
 En las opciones de creación del contenido se puede seleccionar la opción que mantiene el registro en la parte superior de la lista _sticky at top of list_, como elemento destacado que identifica a la sede principal.
 
@@ -62,4 +62,21 @@ En la parte inferior visible en todas las páginas, se presenta una lista no ord
 
 | Nombre de la etiqueta | Tamaño del campo              | Obligatoriedad | Tipo de campo             | Validación del campo                                  |
 |-----------------------|-------------------------------|----------------|---------------------------|-------------------------------------------------------|
-|  Título               | 150 char                      | Si             | Caja de texto (textfield) | Alfanumérico con texto plano                          |
+|  Nombre               | 150 char                      | Si             | Caja de texto (textfield) | Alfanumérico con texto plano                          |
+|  Direccion               | 150 char                      | Si             | Caja de texto (textfield) | Alfanumérico con texto plano                          |
+|  Recepción de solicitudes de información               | 150 char                      | Si             | Caja de texto (textfield) | Alfanumérico con texto plano                          |
+|  Teléfonos               | 3 Registros                      | Si             | Caja de texto (textfield) | Alfanumérico con texto plano. Incluye prefijo: +57 1                          |
+|  Fax               | 3 Registros                      | No             | Caja de texto (textfield) | Alfanumérico con texto plano.                          |
+|  Línea gratuita | 3 Registros                      | No            | Caja de texto (textfield) | Alfanumérico con texto plano.                          |
+|  Correo electrónico institucional | 128 char                      | No            | Enlace (Link) | Valida url absoluta                          |
+|  Correo electrónico notificaciones judiciales | 128 char                      | No            | Enlace (Link) | Valida url absoluta           |
+|  Ciudad               | 60 char                      | Si             | Caja de texto (textfield) | Alfanumérico con texto plano                          |
+|  Departamento               | 60 char                      | Si             | Caja de texto (textfield) | Alfanumérico con texto plano                          |
+|  Horario de atención               | 60 char                      | Si             | Caja de texto (textfield) | Alfanumérico con texto plano                          |
+|  Código postal y ubicación geográfica               | N.A                     | No             | Grupo de campos (fieldset) | Grupo de campos con comportamiento colapsible                          |
+|  -- Código postal| 60 char                     | No             | Campo de texto (textfield) | Alfanumérico con texto plano                          |
+|  -- Enlace a mapa| 128 char                     | No             | Enlace (Link) | Valida url absoluta                         |
+
+
+
+
