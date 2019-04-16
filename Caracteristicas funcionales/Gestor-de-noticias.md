@@ -39,6 +39,8 @@ El tipo de contenido `Noticia` debe tener la siguiente estructura de campos:
 
 ### Criterios de aceptación
 
+
+
 #### Bloque de Noticias destacadas
 
 * En la página principal o el Home del Portal Web se presenta una noticia destacada principal, cuyo tamaño de `imagen destacada` es 310x140 px acompañada de los campos `titulo` y `texto lead`. Para conocer su detalle se debe seleccionar el titulo de la noticia o la imagen.
