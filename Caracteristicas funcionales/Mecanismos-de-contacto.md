@@ -38,10 +38,28 @@ El tipo de contenido `1. Mecanismos de contacto` debe tener la siguiente estruct
 
 | Como | Yo quiero | Para |
 | ---  | --------- | ---- |
-| Ciudadano | Ver la información de los mecanismos de contacto a través la página con datos de la sede principal, y página con el listado de sucursales, sede principal y pie de página | Conocer en detalle la sede y sucursales de la Entidad|
+| Ciudadano | Ver la información de los mecanismos de contacto a través la página con datos de la sede principal, y página con el listado de sucursales, sede principal y bloque en el pie de página | Conocer en detalle la sede y sucursales de la Entidad|
 
 #### Página sede principal
 
 Esta página presenta de manera organizada los campos: `Dirección`, `Teléfono`, `Fax`, `Línea Gratuita`, `Correo electrónico institucional`, `Correo electrónico de notificaciones judiciales`, `Horario de atención`, `Departamento`, `Ciudad` y `Código postal`. Incluye un enlace llamado "Ver Mapa" que presenta en forma de popup la georrefernciación de la sede a través del visor de mapas del servicio del código postal de Colombia. Este se obtiene a partir del campo `Enlace a mapa`.
 
+En las opciones de creación del contenido se puede seleccionar la opción que mantiene el registro en la parte superior de la lista _sticky at top of list_, como elemento destacado que identifica a la sede principal.
 
+#### Página Localización física, sucursales o regionales
+
+Esta página presenta una tabla ordenada con los campos: `Nombre`, `Dirección`, `Ciudad`, `Departamento` y `Horario de atención`. Incluye una columna llamada _Datos de Contacto_, que para cada registro permite ampliar la información a través de un botón _Expandir_, el cual presenta mediante un popup los campos `Nombre`, `telefonos`, `línea gratuita` y `correo electrónico institucional`. 
+
+Esta vista presenta todos los registros incluyendo la sede principal.
+
+#### Bloque en el pie de página
+
+En la parte inferior visible en todas las páginas, se presenta una lista no ordenada con los campos: `Dirección`, `Teléfono`, `Fax`, `Línea gratuita`, `Correo electrónico institucional`, `Horario de atención`, `Departamento, Ciudad y Código postal`.
+
+### Estructura de datos
+
+#### Tipo de contenido: Noticia
+
+| Nombre de la etiqueta | Tamaño del campo              | Obligatoriedad | Tipo de campo             | Validación del campo                                  |
+|-----------------------|-------------------------------|----------------|---------------------------|-------------------------------------------------------|
+|  Título               | 150 char                      | Si             | Caja de texto (textfield) | Alfanumérico con texto plano                          |
