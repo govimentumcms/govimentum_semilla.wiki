@@ -18,18 +18,30 @@ Permite gestionar la información relacionada con los datos básicos de la Entid
 
 El tipo de contenido `1. Mecanismos de contacto` debe tener la siguiente estructura de campos:
 
-* `Nombre`
-* `Dirección`
-* `Recepción de solicitudes o información`
-* `Teléfonos`
+* `Nombre` (*)
+* `Dirección` (*)
+* `Recepción de solicitudes o información` (*)
+* `Teléfonos` (*)
 * `Fax`
 * `Línea gratuita`
 * `Correo electrónico institucional`
 * `Correo electrónico notificaciones judiciales`
-* `Ciudad`
-* `Departamento`
-* `Horario de atención`
+* `Ciudad` (*)
+* `Departamento` (*)
+* `Horario de atención` (*)
 * `Apps`
 * Código postal y ubicación geográfica
  * `Código postal`
  * `Enlace a mapa`
+
+**Nota:** Los campos marcados con (*) son obligatorios
+
+| Como | Yo quiero | Para |
+| ---  | --------- | ---- |
+| Ciudadano | Ver la información de los mecanismos de contacto a través la página con datos de la sede principal, y página con el listado de sucursales, sede principal y pie de página | Conocer en detalle la sede y sucursales de la Entidad|
+
+#### Página sede principal
+
+Esta página presenta de manera organizada los campos: `Dirección`, `Teléfono`, `Fax`, `Línea Gratuita`, `Correo electrónico institucional`, `Correo electrónico de notificaciones judiciales`, `Horario de atención`, `Departamento`, `Ciudad` y `Código postal`. Incluye un enlace llamado "Ver Mapa" que presenta en forma de popup la georrefernciación de la sede a través del visor de mapas del servicio del código postal de Colombia. Este se obtiene a partir del campo `Enlace a mapa`.
+
+
