@@ -1,4 +1,4 @@
-<!-- --- title: CMS Mecanismos de contacto -->
+<!-- --- title: Mecanismos de contacto -->
 
 Permite gestionar la información relacionada con los datos básicos de la Entidad, especificando los canales de comunicación para los ciudadanos, usuarios y grupos de interés disponibles.  La información publicada a través de esta característica funcional es agrupada en una misma sección y en el pie de página del sitio web de la Entidad.
 
