@@ -58,7 +58,7 @@ En la parte inferior visible en todas las páginas, se presenta una lista no ord
 
 ### Estructura de datos
 
-#### Tipo de contenido: Noticia
+#### Tipo de contenido: 1. Mecanismos de contacto
 
 | Nombre de la etiqueta | Tamaño del campo              | Obligatoriedad | Tipo de campo             | Validación del campo                                  |
 |-----------------------|-------------------------------|----------------|---------------------------|-------------------------------------------------------|
