@@ -8,7 +8,7 @@ Govimentum cuenta con varios componentes que conforman la estructura de la líne
 
 ## Empezando a usar Govimentum
 
-Govimentum  cuenta  con  dos  repositorios  en  la  plataforma   de   desarrollo   colaborativo   https://gitlab.com,   en   donde  se  aloja  el  código  fuente  del  proyecto:  En  primer  lugar,  govimentum_semilla es un repositorio orientado a desarrolladores puesto que tiene la estructura de submódulos de Git con referencia a los repositorios de las características funcionales que conforman la  Distribución. En  segundo  lugar,  govimentum_releases es  un  repositorio orientado a usuarios finales en donde se consolidan todas las características funcionales y versiones estables del proyecto.
+Govimentum  cuenta  con  dos  repositorios  en  la  plataforma   de   desarrollo   colaborativo   https://github.com,   en   donde  se  aloja  el  código  fuente  del  proyecto:  En  primer  lugar,  govimentum_semilla es un repositorio orientado a desarrolladores puesto que tiene la estructura de submódulos de Git con referencia a los repositorios de las características funcionales que conforman la  Distribución. En  segundo  lugar,  govimentum_releases es  un  repositorio orientado a usuarios finales en donde se consolidan todas las características funcionales y versiones estables del proyecto.
 
 ### Requerimientos técnicos
 
@@ -31,9 +31,9 @@ Govimentum cuenta con varias alternativas para obtener el core de Drupal, módul
 
 Clonar el repositorio _govimentum_semilla_ de la Distribución CMS:
 
-`git clone git@gitlab.com:DDCMS_Govimentum/govimentum_semilla.git`
+`https://github.com/govimentumcms/govimentum_semilla.git`
 
-El repositorio govimentum_semilla está compuesto de [varios submodulos de Git](https://gitlab.com/DDCMS_Govimentum/govimentum_semilla/tree/7.x-1.x/www/sites/all/modules/features) por cada una de las _características funcionales_ de Govimentum, excepto por el contenido predeterminado, las cuales están localizadas en el directorio `sites/all/modules/features`. Los subdirectorios de estos módulos estarán vacíos luego de haber sido clonado este repositorio por primera vez como se observa a continuación:
+El repositorio govimentum_semilla está compuesto de [varios submodulos de Git](https://github.com/govimentumcms/govimentum_semilla/tree/7.x-1.x/www/sites/all/modules/features) por cada una de las _características funcionales_ de Govimentum, excepto por el contenido predeterminado, las cuales están localizadas en el directorio `sites/all/modules/features`. Los subdirectorios de estos módulos estarán vacíos luego de haber sido clonado este repositorio por primera vez como se observa a continuación:
 
 ```shell
  tree sites/all/modules/features
@@ -67,7 +67,7 @@ Para obtener el código de las _características funcionales_ se deben clonar de
 
 `git submodule update --remote --recursive --init`
 
-Para evitar que el usuario ingrese sus credenciales para cada uno de los submodulos, se debe configurar Git para almacenar en un cache temporal su nombre de usuario y contraseña, las cuales son utilizadas en las peticiones via https con Gitlab.
+Para evitar que el usuario ingrese sus credenciales para cada uno de los submodulos, se debe configurar Git para almacenar en un cache temporal su nombre de usuario y contraseña, las cuales son utilizadas en las peticiones via https con Github.
 
 `git config --global credential.helper 'cache --timeout=300'`
 
@@ -75,11 +75,11 @@ Para evitar que el usuario ingrese sus credenciales para cada uno de los submodu
 
 Construir Govimentum mediante la descarga de sus componentes en el directorio `www` 
 
-`drush make https://gitlab.com/DDCMS_Govimentum/govimentum_semilla/raw/7.x-1.x/govimentum_https.make www`
+`drush make https://raw.githubusercontent.com/govimentumcms/govimentum_semilla/7.x-1.x/govimentum_https.make www`
 
 Construir Govimentum sobre una instalación de Drupal existente en el directorio `www`
 
-`drush make https://gitlab.com/DDCMS_Govimentum/govimentum_semilla/raw/7.x-1.x/govimentum_https.make www  --no-core`
+`drush make https://raw.githubusercontent.com/govimentumcms/govimentum_semilla/7.x-1.x/govimentum_https.make www  --no-core`
 
 #### Proceso de instalación
 
@@ -96,12 +96,12 @@ La instalación de Govimentum es un proceso guiado de 6 pasos que facilita al we
 
 En Drupal, las características funcionales son gestionadas por el módulo Features, el cual provee un mecanismo para la gestión de la configuración de los componentes estructurales de un sitio web como: tipos de contenido, campos, vocabularios, menús, etc. En Govimentum las características funcionales implementan los casos de uso de las noticias, eventos, enlaces destacados, categorías de información del estándar de divulgación y publicación de información pública, entre otros tantos.
 
-* [Gestor de noticias](Caracteristicas Funcionales/Gestor de noticias)
-* [Gestor de eventos](Caracteristicas+funcionales/Gestor-de-eventos)
-* [Gestor de carrusel de imágenes](Caracteristicas+funcionales/Gestor-de-carrusel-de-imagenes)
-* [Gestor de enlaces destacados](Caracteristicas+funcionales/Gestor-de-enlaces-destacados)
-* [Mecanismos de contacto](Caracteristicas+funcionales/Mecanismos-de-contacto)
-* [Información de interés](Caracteristicas+funcionales/Informacion-de-interes)
+* [Gestor de noticias](Gestor-de-noticias)
+* [Gestor de eventos](Gestor-de-eventos)
+* [Gestor de carrusel de imágenes](Gestor-de-carrusel-de-imagenes)
+* [Gestor de enlaces destacados](Gestor-de-enlaces-destacados)
+* [Mecanismos de contacto](Mecanismos-de-contacto)
+* [Información de interés](Informacion-de-interes)
 * Estructura orgánica y talento humano
 * Normatividad
 * Presupuesto
