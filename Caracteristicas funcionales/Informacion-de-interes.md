@@ -84,19 +84,29 @@ El tipo de contenido `2.5. Glosario` debe tener la siguiente estructura de campo
 
 #### Página de Estudios, investigaciones y otras publicaciones
 
-TODO:
+Esta página presenta una descripción de la categoría de información con un listado de documentos organizados a través de un acordeon que los agrupa de acuerdo con su clasificación. Por tanto la metadata de los documentos que se presenta en esta página es la siguiente: `Clasificación del documento`, `Titulo`, `Descripción`, `Periodicidad` 
+Cada documento cuenta con on boton que permite descargar el archivo adjunto o enlazar con la referencia externa al mismo.
+El titulo del documento enlaza con el detalle del contenido, que adicionalmente incluye la `Fecha de publicación` y un botón para regresar a la página anterior.
+
+Esta página cuenta con una navegación de tercer nivel con los enlaces a los demás temas relacionados con esta categoría de información.
 
 #### Página de Convocatorias
 
-TODO:
+Esta página presenta una descripción de la categoría de información con un listado de documentos organizados a través de un acordeon que los agrupa de acuerdo con su clasificación. Por tanto la metadata de los documentos que se presenta en esta página es la siguiente: `Clasificación del documento`, `Titulo`, `Descripción`, `Periodicidad` 
+Cada documento cuenta con on boton que permite descargar el archivo adjunto o enlazar con la referencia externa al mismo.
+El titulo del documento enlaza con el detalle del contenido, que adicionalmente incluye la `Fecha de la convocatoria`, `Descripción`, `Objetivos`, `Requisitos` y un botón para regresar a la página anterior.
 
 #### Página de Preguntas y respuestas frecuentes
 
-TODO:
+Esta página presenta una descripción de la categoría de información con un listado de contenidos organizados a través de un acordeon que los agrupa de acuerdo con su clasificación. Por tanto la metadata de los contenidos que se presenta en esta página es la siguiente: `Clasificación`, `Pregunta`, `Respuesta`. 
+
+El titulo del contenido enlaza con el detalle del contenido sin cambios en la metadata, y un botón para regresar a la página anterior.
 
 #### Página de Información adicional
 
-TODO:
+Esta página presenta una descripción de la categoría de información con un listado de documentos organizados a través de un acordeon que los agrupa de acuerdo con su clasificación. Por tanto la metadata de los documentos que se presenta en esta página es la siguiente: `Clasificación del documento`, `Titulo`, `Descripción`, `Periodicidad` 
+Cada documento cuenta con on boton que permite descargar el archivo adjunto o enlazar con la referencia externa al mismo.
+El titulo del documento enlaza con el detalle del contenido, que adicionalmente incluye la `Fecha de publicación` y un botón para regresar a la página anterior.
 
 ### Estructura de datos
 
