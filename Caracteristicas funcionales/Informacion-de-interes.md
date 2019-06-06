@@ -114,8 +114,48 @@ El titulo del documento enlaza con el detalle del contenido, que adicionalmente 
 
 | Nombre de la etiqueta | Tamaño del campo              | Obligatoriedad | Tipo de campo             | Validación del campo                                  |
 |-----------------------|-------------------------------|----------------|---------------------------|-------------------------------------------------------|
-|  Nombre               | 150 char                      | Si             | Caja de texto (textfield) | Alfanumérico con texto plano                          |
+|  Titulo               | 150 char                      | Si             | Caja de texto (textfield) | Alfanumérico con texto plano                          |
+|  Descripción          | 1024 char                      | Si             | Area de texto (textarea) | Alfanumérico con texto en formato HTML                          |
+|  Categorización       |N.A.                      |     N.A           | Grupo de campos (fieldset)| Grupo de campos colapsible con estado incial abierto                           |
+|  -- Fecha       | 12 char                      |              | Fecha (date) | Campo de fecha con el formato YYYY/MM/DD                          |
+|  -- Periodicidad       | 150 char                      | Si             | Término de referencia (termreference) | Lista de términos asociados al vocabulario Periodicidad con los valores: Anual, Bimensual, Cuatrienial, Custrimestral, Diaria, Mensual, Semanal, Semestral, Trimestral                          |
+|  -- Clasificación del documento       | 150 char                      | Si             | Término de referencia (termreference) | Lista de chequeo de términos asociados al vocabulario: Clasificación Documentos con los valores Estudios, Información Adicional, Investigaciones, Otras Publicaciones                          |
+|  Recurso       |N.A.                      |     N.A           | Grupo de campos (fieldset)| Grupo de campos colapsible con estado incial abierto                           |
+|  -- Tipo de recurso       | 10 char                      |              | Lista (list) | Lista de chequeo con los valores: Documento adjunto y Enlace externo                          |
+|  -- Adjunto       | 150 char                      | Si             | Archivo (managed_file) | Campo para subir archivos que acepta los formatos: txt, pdf, xls, xlsx, ppt, pptx, doc, docx; los cuales son almacenados en el directorio Documentos                          |
+|  -- Enlace       | 256 char                      | Si             | Enlace (link) | Campo de enlace que valida URL absoluta                          |
 
+#### Tipo de contenido: 2.3. Convocatoria
+
+| Nombre de la etiqueta | Tamaño del campo              | Obligatoriedad | Tipo de campo             | Validación del campo                                  |
+|-----------------------|-------------------------------|----------------|---------------------------|-------------------------------------------------------|
+|  Nombre               | 150 char                      | Si             | Caja de texto (textfield) | Alfanumérico con texto plano                          |
+|  Descripción               | 1024 char                      | Si             | Area de texto (textarea) | Alfanumérico con formato HTML                          |
+|  Objetivos               | 1024 char                      | Si             | Area de texto (textarea) | Alfanumérico con formato HTML                          |
+|  Fechas               | 32 char                      | Si             | Fecha (Date) |  Campo de fecha con el formato YYYY/MM/DD que colecta fecha de finalización                         |                          |
+|  Periodicidad       | 150 char                      | No             | Término de referencia (termreference) | Lista de términos asociados al vocabulario Periodicidad con los valores: Anual, Bimensual, Cuatrienial, Custrimestral, Diaria, Mensual, Semanal, Semestral, Trimestral                          |
+| Clasificación       | 150 char                      | Si             | Término de referencia (termreference) | Lista de chequeo de términos asociados al vocabulario: Clasificación convocatoria con los valores Cultural, Deportiva, Económica, Empleo                          |
+|  Tipo de recurso       | 10 char                      |              | Lista (list) | Lista de chequeo con los valores: Documento adjunto y Enlace externo                          |
+|  Adjunto       | 150 char                      | Si             | Archivo (managed_file) | Campo para subir archivos que acepta los formatos: txt, pdf, xls, xlsx, ppt, pptx, doc, docx; los cuales son almacenados en el directorio Documentos                          |
+|  Enlace       | 256 char                      | Si             | Enlace (link) | Campo de enlace que valida URL absoluta                          |
+
+#### Tipo de contenido: 2.4. Preguntas y respuestas frecuentes`
+
+| Nombre de la etiqueta | Tamaño del campo              | Obligatoriedad | Tipo de campo             | Validación del campo                                  |
+|-----------------------|-------------------------------|----------------|---------------------------|-------------------------------------------------------|
+|  Pregunta               | 150 char                      | Si             | Caja de texto (textfield) | Alfanumérico con texto plano                          |
+|  Respuesta               | 1024 char                      | Si             | Área de texto (textarea) | Alfanumérico con formato html                          |
+| Clasificación       | 150 char                      | Si             | Término de referencia (termreference) | Lista de chequeo de términos asociados al vocabulario: Clasificación FAQS con el valor General                          |
+
+#### Tipo de contenido: 2.5. Glosario
+
+| Nombre de la etiqueta | Tamaño del campo              | Obligatoriedad | Tipo de campo             | Validación del campo                                  |
+|-----------------------|-------------------------------|----------------|---------------------------|-------------------------------------------------------|
+|  Término               | 150 char                      | Si             | Caja de texto (textfield) | Alfanumérico con texto plano                          |
+|  Definición               | 1024 char                      | Si             | Área de texto (textarea) | Alfanumérico con formato html                          |
+|  Referencia               | 12 char                      | No             | Lista (list), Campo condicional | Lista de chequeo con los valores: Enlace, Texto                          |
+|  Link Referencia               | 256 char                      | No             | Enlace (Link) | Campo de enlace que valida url absoluta                          |
+|  Texto               | 1024 char                      | No             | Área de texto (textarea) | Alfanumérico con formato html                          |
 
 
 
